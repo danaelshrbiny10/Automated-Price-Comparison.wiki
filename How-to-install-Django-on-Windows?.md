@@ -13,9 +13,9 @@ After installation, open the command prompt and check that the Python version ma
 #### Second: Setting up a virtual environment
 Let’s start by creating a folder for our project.
 
-> `mkdir myproject `                         #creating our project folder
+> `mkdir myproject                       #creating our project folder `
 
-> `cd myproject `                           #changing into our project folder directory
+> `cd myproject                 #changing into our project folder directory `
 
 A virtual environment helps create an isolated Python environment that will contain all that packages that our Django project will need. Let’s create a virtual environment named venv.
 
@@ -45,8 +45,10 @@ Change your current directory into our Django project django_app.
 > `cd django_app`
 
 Add the app name to the installed apps section of the file.
+
 > ...
-INSTALLED_APPS = [
+INSTALLED_APPS = 
+[
     ...
     'django.contrib.messages',
     'django.contrib.staticfiles',
